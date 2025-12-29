@@ -11,6 +11,8 @@ export interface Task {
   text: string;
   completed: boolean;
   createdAt: number;
+  reminder?: number; // timestamp em ms
+  notified?: boolean; // controle para não repetir notificação
 }
 
 export interface MotivationalResponse {
